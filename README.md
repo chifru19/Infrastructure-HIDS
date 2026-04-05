@@ -33,10 +33,6 @@ Environment Management: Resolving macOS-specific package installation constraint
 
 
 
-
-## 👤 Part 2: LinkedIn "About" / Resume Section
-Use this to summarize your expertise. It uses "Action Verbs" that recruiters love.
-
 > **Infrastructure Security Project | Python HIDS Developer**
 > * Developed a high-performance Host Intrusion Detection System (HIDS) utilizing Python to integrate system telemetry with network security protocols.
 > * Engineered a multi-threaded architecture to monitor hardware health (CPU/RAM) while simultaneously performing deep-packet inspection (DPI) for unsecure traffic.
