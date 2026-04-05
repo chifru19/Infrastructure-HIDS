@@ -44,13 +44,4 @@ Use this to summarize your expertise. It uses "Action Verbs" that recruiters lov
 > * Resolved complex deployment issues related to macOS system-managed environments and administrative privilege escalation.
 
 ---
-
-### 💡 Pro-Tip for your GitHub
-Since you already have the screenshots of the **[SYSTEM] heartbeats** and the **🚨 IDS ALERTS**, you should definitely upload them to your GitHub repository and include them in the README. 
-
-1. Create a folder in your repo called `screenshots`.
-2. Add a line in your README like: `![Dashboard View](screenshots/hids_demo.png)`
-
-This visual proof is often the difference between a recruiter clicking "Message" or moving to the next profile. 
-
-**Should we move on to drafting the "Project Description" for your LinkedIn Featured section next, or are you ready to upload the code to GitHub?**
+`![Dashboard View](screenshots/hids_demo.png
