@@ -32,7 +32,7 @@ Conurrency: Managing thread safety and shared data structures (Port Scan history
 Environment Management: Resolving macOS-specific package installation constraints.
 
 
----
+
 
 ## 👤 Part 2: LinkedIn "About" / Resume Section
 Use this to summarize your expertise. It uses "Action Verbs" that recruiters love.
@@ -41,7 +41,4 @@ Use this to summarize your expertise. It uses "Action Verbs" that recruiters lov
 > * Developed a high-performance Host Intrusion Detection System (HIDS) utilizing Python to integrate system telemetry with network security protocols.
 > * Engineered a multi-threaded architecture to monitor hardware health (CPU/RAM) while simultaneously performing deep-packet inspection (DPI) for unsecure traffic.
 > * Implemented behavioral-based detection algorithms to identify and log reconnaissance activities like Port Scanning.
-> * Resolved complex deployment issues related to macOS system-managed environments and administrative privilege escalation.
-
----
-`![Dashboard View](screenshots/hids_demo.png
+> * Resolved complex deployment issues related to macOS system-managed environments and administrative privilege escalation
